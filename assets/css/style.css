@@ -1,0 +1,59 @@
+/* Custom CSS for fonts and animations */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff; /* White background */
+    color: #334155; /* slate-700 for text */
+    scroll-behavior: smooth;
+}
+
+/* Primary button styling - SOLID BLUE */
+.btn-primary {
+    background-color: #2563eb; /* blue-600 */
+    color: #ffffff;
+    padding: 0.75rem 1.5rem; /* 12px 24px */
+    border-radius: 0.5rem; /* 8px */
+    font-weight: 600;
+    transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+.btn-primary:hover {
+    background-color: #1d4ed8; /* blue-700 */
+    transform: translateY(-2px);
+}
+
+/* Secondary button styling - BORDERED */
+.btn-secondary {
+    background-color: transparent;
+    color: #2563eb; /* blue-600 */
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    border: 1px solid #93c5fd; /* blue-300 */
+    transition: all 0.2s ease-in-out;
+}
+.btn-secondary:hover {
+    background-color: #eff6ff; /* blue-50 */
+    border-color: #2563eb; /* blue-600 */
+    transform: translateY(-2px);
+}
+
+/* CODE PARA SA FLOATING EFFECT */
+.floating-icon {
+    animation-name: float;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
